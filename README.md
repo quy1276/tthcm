@@ -1,24 +1,24 @@
-MTTQVN 1955
-MTLV 1946
-VNQDD 12/1927
-Soi đường
-VNCMTN 6/1925
-HCM mỹ 12-13 
-13-17 anh
-DKM 1927
-Bản án pháp 1925
-An nam 18/6/1919
-Kim chỉ nam VII-1991
-2 quá độ 5 kinh te
-Dcsvn ra đời 3 nto
-VMinh 19/5/1941
-KN TTHCM IX
-kêu gọi toàn quốc k/c khi nào -> 19/12/1946
-Quan điểm HCM về xây dựng văn hóa mới → 5 nội dung 
-HCM: "Độc lập nghĩa là chúng tôi điều khiển lấy mọi công việc của chúng tôi, không có sự can thiệp ở ngoài vào" → Nguyên tắc đoàn kết quốc tế 7
-Báo thanh niên 1925
-3 tổ chức cộng sản đầu 1930
-Patonốt 6/61884
+ - MTTQVN 1955
+- MTLV 1946
+- VNQDD 12/1927
+- Soi đường
+- VNCMTN 6/1925
+- HCM mỹ 12-13 
+- 13-17 anh
+- DKM 1927
+- Bản án pháp 1925
+- An nam 18/6/1919
+- Kim chỉ nam VII-1991
+- 2 quá độ 5 kinh te
+- Dcsvn ra đời 3 nto
+- VMinh 19/5/1941
+- KN TTHCM IX
+- kêu gọi toàn quốc k/c khi nào -> 19/12/1946
+- Quan điểm HCM về xây dựng văn hóa mới → 5 nội dung 
+- HCM: "Độc lập nghĩa là chúng tôi điều khiển lấy mọi công việc của chúng tôi, không có sự  can thiệp ở ngoài vào" → Nguyên tắc đoàn kết quốc tế 7
+- Báo thanh niên 1925
+- 3 tổ chức cộng sản đầu 1930
+- Patonốt 6/61884
 - HCM trực tiếp chỉ huy chống Pháp: Biên giới thu đông 
 - Đảng có vai trò ntn trong lãnh đạo giải phóng:
  - Đòi độc lập cho ai: Dân tộc VN và các dân tộc áp bức 
