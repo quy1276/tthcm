@@ -38,3 +38,4 @@
 - Đại hội nào đánh dấu nhận thức của Đảng về TTHCM và chủ nghĩa Mác: đại hội VII (1991) 
 - Môn học TTHCM có mối quan hệ ntn với các môn khác: mqh biện chứng 
 - Ý nghĩa đối với sv: 3 cái (nâng cao năng lc, phẩm chất, bồi dưỡng...)
+- toàn đảng ra sức học tập II(1951)
