@@ -39,3 +39,5 @@
 - Môn học TTHCM có mối quan hệ ntn với các môn khác: mqh biện chứng 
 - Ý nghĩa đối với sv: 3 cái (nâng cao năng lc, phẩm chất, bồi dưỡng...)
 - toàn đảng ra sức học tập II(1951)
+- con đường GP 1/1941
+- Đảng XHPhap 1919
